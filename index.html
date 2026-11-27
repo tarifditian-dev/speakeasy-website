@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speakeasy | Learn Japanese — JLPT N5 to N2 Classes & Study in Japan</title>
+<meta name="description" content="Speakeasy teaches Japanese the practical way: JLPT N5–N2 courses, conversation classes, online and classroom batches, and guidance for studying and working in Japan.">
+<meta name="keywords" content="learn Japanese, Japanese classes India, JLPT N5, JLPT N4, JLPT N3, Japanese language course, study in Japan, Speakeasy">
+<link rel="canonical" href="https://www.speakeasy.co.in/">
+<meta property="og:title" content="Speakeasy — Learn Japanese, the easy way">
+<meta property="og:description" content="JLPT N5–N2 courses, conversation classes and study-in-Japan guidance.">
+<meta property="og:url" content="https://www.speakeasy.co.in/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23c8341f'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='serif'>話</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!--
+  GOOGLE ADSENSE (optional) — once your AdSense account is approved, paste the
+  script Google gives you here, e.g.:
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+
+<style>
+  :root{
+    --washi:#f7f2e8; --paper:#fffdf8; --ink:#1d1a17; --ink-soft:#4a443d;
+    --shu:#c8341f; --shu-dark:#a32715; --matcha:#5b6e3a; --gold:#c9a44c;
+    --line:#e4dccb; --radius:14px;
+    --serif:'Noto Serif JP', Georgia, serif; --sans:'Inter', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--ink);background:var(--washi);line-height:1.65;font-size:17px}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  h1,h2,h3{font-family:var(--serif);line-height:1.2}
+  .eyebrow{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--shu);font-weight:600}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;transition:.2s}
+  .btn-primary{background:var(--shu);color:#fff}
+  .btn-primary:hover{background:var(--shu-dark)}
+  .btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+  .btn-ghost:hover{background:var(--ink);color:var(--washi)}
+
+  /* Announcement ad ribbon */
+  .ribbon{background:var(--ink);color:var(--washi);font-size:.9rem;text-align:center;padding:.6rem 1rem}
+  .ribbon a{color:var(--gold);font-weight:600}
+
+  /* Nav */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(247,242,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .logo{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+  .logo-mark{width:40px;height:40px;border-radius:50%;background:var(--shu);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:900;font-size:1.25rem}
+  .logo-text{font-family:var(--serif);font-weight:900;font-size:1.35rem;letter-spacing:.01em}
+  .logo-text small{display:block;font-family:var(--sans);font-weight:500;font-size:.68rem;letter-spacing:.14em;color:var(--ink-soft);text-transform:uppercase;margin-top:-2px}
+  .nav ul{display:flex;gap:1.8rem;list-style:none;align-items:center}
+  .nav ul a{text-decoration:none;font-weight:500;font-size:.95rem}
+  .nav ul a:hover{color:var(--shu)}
+  .menu-btn{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;padding:5.5rem 0 4.5rem}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+  .hero h1{font-size:clamp(2.4rem,5.2vw,4rem);font-weight:900;margin:.8rem 0 1.2rem}
+  .hero h1 em{font-style:normal;color:var(--shu)}
+  .hero p.lead{font-size:1.15rem;color:var(--ink-soft);max-width:34rem}
+  .hero .ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
+  .hero-stats{display:flex;gap:2.2rem;margin-top:2.6rem;flex-wrap:wrap}
+  .hero-stats strong{display:block;font-family:var(--serif);font-size:1.7rem}
+  .hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+  .hero-art{position:relative;aspect-ratio:1;max-width:440px;justify-self:center;width:100%}
+  .sun{position:absolute;inset:8%;border-radius:50%;background:var(--shu)}
+  .kanji-big{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-weight:900;font-size:clamp(7rem,15vw,11rem);color:var(--washi);writing-mode:vertical-rl;letter-spacing:.05em}
+  .hero-card{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.1rem;box-shadow:0 10px 30px rgba(0,0,0,.08);font-size:.9rem}
+  .hero-card b{font-family:var(--serif);font-size:1.15rem;display:block}
+  .hc1{left:-6%;bottom:12%}
+  .hc2{right:-4%;top:10%}
+  .wave{position:absolute;right:-120px;bottom:-140px;width:420px;opacity:.08;pointer-events:none}
+
+  section{padding:5rem 0}
+  .section-head{max-width:640px;margin-bottom:3rem}
+  .section-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:.5rem 0 .8rem}
+  .section-head p{color:var(--ink-soft)}
+
+  /* Courses */
+  .courses{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .course{background:var(--washi);border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem;display:flex;flex-direction:column;transition:.25s;position:relative}
+  .course:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.08)}
+  .level{font-family:var(--serif);font-weight:900;font-size:2.4rem;color:var(--shu);line-height:1}
+  .course h3{font-size:1.25rem;margin:.6rem 0 .5rem}
+  .course p{color:var(--ink-soft);font-size:.95rem;flex:1}
+  .course ul{list-style:none;margin:1rem 0 1.3rem;font-size:.9rem}
+  .course li{padding:.3rem 0;border-bottom:1px dashed var(--line)}
+  .course li::before{content:"◦ ";color:var(--shu)}
+  .tag{position:absolute;top:1.2rem;right:1.2rem;background:var(--matcha);color:#fff;font-size:.72rem;padding:.25rem .65rem;border-radius:999px;font-weight:600;letter-spacing:.04em}
+  .course a{font-weight:600;color:var(--shu);text-decoration:none}
+
+  /* Promo ad banner */
+  .promo{padding:0;margin:4rem auto}
+  .promo-inner{background:var(--ink);color:var(--washi);border-radius:22px;padding:3rem;display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;position:relative;overflow:hidden}
+  .promo-inner::after{content:"始";position:absolute;right:-1rem;bottom:-4rem;font-family:var(--serif);font-size:16rem;font-weight:900;color:rgba(255,255,255,.05)}
+  .promo .ad-label{font-size:.7rem;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+  .promo h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.6rem 0}
+  .promo p{opacity:.85}
+  .countdown{display:flex;gap:.8rem;justify-content:flex-end;position:relative;z-index:1}
+  .countdown div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:.9rem 1rem;text-align:center;min-width:76px}
+  .countdown b{display:block;font-family:var(--serif);font-size:1.9rem}
+  .countdown span{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;opacity:.7}
+
+  /* Why */
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+  .why{padding:1.5rem;border-left:3px solid var(--shu);background:var(--paper);border-radius:0 var(--radius) var(--radius) 0}
+  .why .icon{font-family:var(--serif);font-size:2rem;color:var(--shu);font-weight:900}
+  .why h3{font-size:1.1rem;margin:.5rem 0}
+  .why p{font-size:.93rem;color:var(--ink-soft)}
+
+  /* Kana practice widget */
+  .kana{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .kana .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+  .flash{background:var(--washi);border:1px solid var(--line);border-radius:22px;padding:2.5rem;text-align:center}
+  .flash .char{font-family:var(--serif);font-size:7rem;font-weight:700;line-height:1.1;color:var(--ink)}
+  .flash .answer{height:2rem;font-size:1.3rem;font-weight:600;color:var(--shu);margin:.6rem 0 1.2rem}
+  .flash .row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+  .toggle{display:flex;gap:.4rem;justify-content:center;margin-bottom:1.2rem}
+  .toggle button{border:1px solid var(--line);background:var(--paper);padding:.4rem .9rem;border-radius:999px;cursor:pointer;font-family:var(--sans);font-size:.85rem}
+  .toggle button.on{background:var(--ink);color:var(--washi);border-color:var(--ink)}
+
+  /* Pathway */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+  .step{position:relative;padding:1.6rem 1.4rem;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius)}
+  .step::before{counter-increment:s;content:counter(s,cjk-decimal);font-family:var(--serif);font-weight:900;font-size:1.6rem;color:#fff;background:var(--shu);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;margin-bottom:1rem}
+  .step h3{font-size:1.08rem;margin-bottom:.4rem}
+  .step p{font-size:.92rem;color:var(--ink-soft)}
+
+  /* Ad slot */
+  .ad-slot{margin:0 auto;border:1px dashed #c9bfa9;border-radius:12px;padding:1.2rem;text-align:center;color:#9a8f79;font-size:.8rem;min-height:110px;display:grid;place-items:center}
+
+  /* FAQ */
+  details{border-bottom:1px solid var(--line);padding:1.1rem 0}
+  summary{cursor:pointer;font-weight:600;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between}
+  summary::after{content:"+";color:var(--shu);font-size:1.4rem;line-height:1}
+  details[open] summary::after{content:"−"}
+  details p{margin-top:.7rem;color:var(--ink-soft)}
+  .faq-wrap{max-width:800px}
+
+  /* Contact */
+  .contact{background:var(--shu);color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+  .contact .eyebrow{color:#ffd9b8}
+  .contact h2{font-size:clamp(2rem,3.6vw,2.8rem);margin:.5rem 0 1rem}
+  .contact-list{list-style:none;margin-top:1.6rem}
+  .contact-list li{padding:.5rem 0;font-size:1.02rem}
+  .contact-list a{color:#fff;font-weight:600}
+  form{background:var(--paper);color:var(--ink);border-radius:20px;padding:2rem;display:grid;gap:1rem}
+  label{font-size:.85rem;font-weight:600;display:grid;gap:.35rem}
+  input,select,textarea{font:inherit;padding:.75rem .9rem;border:1px solid var(--line);border-radius:10px;background:var(--washi);width:100%}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--shu);border-color:transparent}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+
+  footer{background:var(--ink);color:#bdb5a6;padding:3rem 0 2rem;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1.5rem}
+  footer .logo-text{color:var(--washi)}
+  footer a{color:#bdb5a6;text-decoration:none;margin-right:1.2rem}
+  footer a:hover{color:#fff}
+
+  .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+  .wa-float svg{width:30px;height:30px;fill:#fff}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:.7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:960px){
+    .hero .wrap,.kana .wrap,.contact .wrap,.promo-inner{grid-template-columns:1fr}
+    .grid-3{grid-template-columns:1fr 1fr}
+    .why-grid,.steps{grid-template-columns:1fr 1fr}
+    .countdown{justify-content:flex-start}
+    .hero-art{max-width:340px}
+  }
+  @media (max-width:720px){
+    .nav ul{display:none;position:absolute;top:70px;left:0;right:0;background:var(--washi);flex-direction:column;padding:1.5rem;border-bottom:1px solid var(--line);gap:1.1rem}
+    .nav ul.open{display:flex}
+    .menu-btn{display:block}
+    .grid-3,.why-grid,.steps,.two{grid-template-columns:1fr}
+    section{padding:3.8rem 0}
+    .promo-inner{padding:2rem}
+    .hc1{left:0}.hc2{right:0}
+  }
+</style>
+</head>
+<body>
+
+<!-- ======= TOP AD / ANNOUNCEMENT RIBBON (edit text & date here) ======= -->
+<div class="ribbon">
+  🎌 Admissions open — new JLPT N5 batch starting soon. Limited seats. <a href="#contact">Book a free demo class →</a>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="Speakeasy home">
+      <span class="logo-mark">話</span>
+      <span class="logo-text">Speakeasy<small>Japanese Language</small></span>
+    </a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul id="menu">
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#why">Why us</a></li>
+      <li><a href="#japan">Study in Japan</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" class="btn btn-primary" style="padding:.55rem 1.2rem;color:#fff">Free demo</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ======= HERO ======= -->
+<section class="hero">
+  <svg class="wave" viewBox="0 0 200 200"><g fill="none" stroke="#1d1a17" stroke-width="3"><circle cx="100" cy="100" r="30"/><circle cx="100" cy="100" r="50"/><circle cx="100" cy="100" r="70"/><circle cx="100" cy="100" r="90"/></g></svg>
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">日本語を話そう · Let's speak Japanese</span>
+      <h1>Learn Japanese<br>the <em>easy</em> way.</h1>
+      <p class="lead">From your first hiragana to JLPT N2 — structured classes, real conversation practice, and a clear path to study and work in Japan.</p>
+      <div class="ctas">
+        <a href="#contact" class="btn btn-primary">Book a free demo class</a>
+        <a href="#courses" class="btn btn-ghost">View courses</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>N5 → N2</strong><span>JLPT levels taught</span></div>
+        <div><strong>Online + Offline</strong><span>Flexible batches</span></div>
+        <div><strong>Japan</strong><span>Study &amp; career guidance</span></div>
+      </div>
+    </div>
+    <div class="hero-art reveal" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="kanji-big">話す</div>
+      <div class="hero-card hc1"><b>こんにちは</b>konnichiwa · hello</div>
+      <div class="hero-card hc2"><b>JLPT N5</b>New batch forming</div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= COURSES ======= -->
+<section class="courses" id="courses">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Courses · コース</span>
+      <h2>A course for every step of your journey</h2>
+      <p>Every course follows the JLPT syllabus and includes speaking practice, so you don't just pass the exam — you can actually talk.</p>
+    </div>
+    <div class="grid-3">
+      <article class="course reveal">
+        <span class="tag">Most popular</span>
+        <div class="level">N5</div>
+        <h3>Beginner Japanese</h3>
+        <p>Start from zero. Hiragana, katakana, basic kanji, everyday phrases and simple grammar.</p>
+        <ul><li>Hiragana &amp; katakana mastery</li><li>~100 kanji, ~800 words</li><li>JLPT N5 mock tests</li></ul>
+        <a href="#contact" data-course="JLPT N5">Enquire →</a>
+      </article>
+      <article class="course reveal">
+        <div class="level">N4</div>
+        <h3>Elementary Japanese</h3>
+        <p>Build on the basics with daily-life conversations, polite forms and more reading.</p>
+        <ul><li>~300 kanji, ~1,500 words</li><li>Listening practice</li><li>JLPT N4 mock tests</li></ul>
+        <a href="#contact" data-course="JLPT N4">Enquire →</a>
+      </article>
+      <article class="course reveal">
+        <div class="level">N3</div>
+        <h3>Intermediate Japanese</h3>
+        <p>Bridge to real-world Japanese: newspapers, workplace talk and natural speech.</p>
+        <ul><li>~650 kanji, ~3,750 words</li><li>Reading comprehension</li><li>JLPT N3 mock tests</li></ul>
+        <a href="#contact" data-course="JLPT N3">Enquire →</a>
+      </article>
+      <article class="course reveal">
+        <div class="level">N2</div>
+        <h3>Upper-Intermediate</h3>
+        <p>The level many Japanese employers and universities look for. Business-ready Japanese.</p>
+        <ul><li>~1,000 kanji, ~6,000 words</li><li>Business &amp; formal Japanese</li><li>JLPT N2 mock tests</li></ul>
+        <a href="#contact" data-course="JLPT N2">Enquire →</a>
+      </article>
+      <article class="course reveal">
+        <div class="level">会話</div>
+        <h3>Conversation Club</h3>
+        <p>Speak, speak, speak. Role-plays, situations and confidence-building sessions.</p>
+        <ul><li>Small groups</li><li>Real-life scenarios</li><li>For any level</li></ul>
+        <a href="#contact" data-course="Conversation">Enquire →</a>
+      </article>
+      <article class="course reveal">
+        <div class="level">🏢</div>
+        <h3>Corporate &amp; College</h3>
+        <p>Japanese programmes for companies and universities, delivered on campus or online.</p>
+        <ul><li>Custom syllabus</li><li>Batch-wise training</li><li>Certification support</li></ul>
+        <a href="#contact" data-course="Corporate / College">Enquire →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======= PROMO AD BANNER (edit offer + date in the script at the bottom) ======= -->
+<div class="wrap promo reveal">
+  <div class="promo-inner">
+    <div>
+      <span class="ad-label">Limited-time offer</span>
+      <h2>New N5 batch — enrol now</h2>
+      <p>Join the next beginner batch and get a free demo class plus study material. Seats are limited.</p>
+      <div style="margin-top:1.5rem"><a href="#contact" class="btn btn-primary">Reserve my seat</a></div>
+    </div>
+    <div class="countdown" id="countdown" aria-label="Time left to enrol">
+      <div><b id="cd-d">--</b><span>Days</span></div>
+      <div><b id="cd-h">--</b><span>Hours</span></div>
+      <div><b id="cd-m">--</b><span>Mins</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ======= WHY US ======= -->
+<section id="why" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Speakeasy · 選ばれる理由</span>
+      <h2>Japanese that sticks</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why reveal"><div class="icon">先</div><h3>Experienced teachers</h3><p>Learn from JLPT-certified trainers who have lived and studied the language.</p></div>
+      <div class="why reveal"><div class="icon">話</div><h3>Speaking first</h3><p>Every class includes conversation, so you build confidence from day one.</p></div>
+      <div class="why reveal"><div class="icon">試</div><h3>Exam-focused</h3><p>Regular mock tests and doubt sessions aligned with the JLPT pattern.</p></div>
+      <div class="why reveal"><div class="icon">道</div><h3>A path to Japan</h3><p>Guidance on language schools, visas and careers when you're ready to go.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= AD SLOT 1 (Google AdSense — paste <ins class="adsbygoogle"> code here) ======= -->
+<div class="wrap"><div class="ad-slot">Advertisement</div></div>
+
+<!-- ======= KANA PRACTICE ======= -->
+<section class="kana">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Try it now · 練習</span>
+      <h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);margin:.5rem 0 1rem">Your first Japanese lesson, right here</h2>
+      <p style="color:var(--ink-soft)">Japanese uses two phonetic alphabets — <b>hiragana</b> for native words and <b>katakana</b> for foreign words. Tap a card and see how many you can read. In our N5 course you'll master all 92 in the first few weeks.</p>
+      <div style="margin-top:1.6rem"><a href="#contact" class="btn btn-ghost">Learn them all with us</a></div>
+    </div>
+    <div class="flash reveal">
+      <div class="toggle">
+        <button class="on" data-set="hira">Hiragana</button>
+        <button data-set="kata">Katakana</button>
+      </div>
+      <div class="char" id="kchar">あ</div>
+      <div class="answer" id="kans"></div>
+      <div class="row">
+        <button class="btn btn-ghost" id="kshow">Show answer</button>
+        <button class="btn btn-primary" id="knext">Next →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= STUDY IN JAPAN ======= -->
+<section id="japan">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Study in Japan · 日本留学</span>
+      <h2>From classroom to Japan in four steps</h2>
+      <p>Want to study or work in Japan? We guide you through the whole journey.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Learn the basics</h3><p>Complete JLPT N5 with us — the minimum most Japanese language schools ask for.</p></div>
+      <div class="step reveal"><h3>Choose a school</h3><p>We help you pick a language school and intake (April, July, October or January).</p></div>
+      <div class="step reveal"><h3>Apply &amp; visa</h3><p>Document checklist, application support and Certificate of Eligibility (COE) guidance.</p></div>
+      <div class="step reveal"><h3>Fly to Japan</h3><p>Pre-departure briefing on housing, part-time work rules and life in Japan.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= FAQ ======= -->
+<section id="faq" style="background:var(--paper);border-top:1px solid var(--line)">
+  <div class="wrap faq-wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQ · よくある質問</span>
+      <h2>Questions, answered</h2>
+    </div>
+    <details class="reveal"><summary>I know zero Japanese. Can I join?</summary><p>Yes. Our N5 course starts from the very first letter. No prior knowledge needed.</p></details>
+    <details class="reveal"><summary>Are classes online or offline?</summary><p>Both. Choose live online batches or classroom sessions — contact us for current timings.</p></details>
+    <details class="reveal"><summary>How long does it take to clear JLPT N5?</summary><p>Most students are exam-ready in about 3–4 months with regular classes and practice.</p></details>
+    <details class="reveal"><summary>When is the JLPT held?</summary><p>The JLPT is held twice a year in India — usually in July and December. We'll help you register.</p></details>
+    <details class="reveal"><summary>Do you help with going to Japan?</summary><p>Yes. We guide students on language schools, applications, visa documents and pre-departure preparation.</p></details>
+  </div>
+</section>
+
+<!-- ======= AD SLOT 2 ======= -->
+<div class="wrap" style="padding:2.5rem 0"><div class="ad-slot">Advertisement</div></div>
+
+<!-- ======= CONTACT ======= -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Contact · お問い合わせ</span>
+      <h2>Book your free demo class</h2>
+      <p>Tell us a little about yourself and we'll get back to you within a day with batch timings and fees.</p>
+      <ul class="contact-list">
+        <li>📞 <a href="tel:+910000000000" id="phone-link">+91 00000 00000</a></li>
+        <li>💬 <a href="https://wa.me/910000000000" target="_blank" rel="noopener" id="wa-link">Chat on WhatsApp</a></li>
+        <li>✉️ <a href="mailto:info@speakeasy.co.in">info@speakeasy.co.in</a></li>
+        <li>🌐 www.speakeasy.co.in</li>
+      </ul>
+    </div>
+    <form id="enquiry" class="reveal">
+      <div class="two">
+        <label>Name<input name="name" required placeholder="Your name"></label>
+        <label>Phone<input name="phone" type="tel" required placeholder="+91"></label>
+      </div>
+      <label>Email<input name="email" type="email" placeholder="you@example.com"></label>
+      <label>Interested in
+        <select name="course" id="course-select">
+          <option>JLPT N5</option><option>JLPT N4</option><option>JLPT N3</option><option>JLPT N2</option>
+          <option>Conversation</option><option>Corporate / College</option><option>Study in Japan</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" rows="3" placeholder="Preferred timing, questions…"></textarea></label>
+      <button class="btn btn-primary" type="submit" style="justify-content:center">Send on WhatsApp</button>
+      <small style="color:var(--ink-soft);text-align:center">Your enquiry opens in WhatsApp — no data is stored on this site.</small>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <span class="logo-text">Speakeasy</span>
+      <p style="margin-top:.4rem">Japanese language classes · JLPT N5–N2 · Study in Japan</p>
+    </div>
+    <div>
+      <a href="#courses">Courses</a><a href="#japan">Study in Japan</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+      <p style="margin-top:.8rem">© <span id="yr"></span> Speakeasy. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" id="wa-float" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.5C5.3 9.9 10.1 5.2 16 5.2s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+  /* ============ EDIT THESE SETTINGS ============ */
+  const WHATSAPP_NUMBER = "910000000000";        // country code + number, no + or spaces
+  const PHONE_DISPLAY   = "+91 00000 00000";
+  const BATCH_DEADLINE  = "2027-01-05T23:59:00+05:30"; // countdown target for the promo banner
+  /* ============================================= */
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.getElementById('phone-link').textContent = PHONE_DISPLAY;
+  document.getElementById('phone-link').href = 'tel:+' + WHATSAPP_NUMBER;
+  ['wa-link','wa-float'].forEach(id => document.getElementById(id).href = 'https://wa.me/' + WHATSAPP_NUMBER);
+
+  // Countdown
+  const end = new Date(BATCH_DEADLINE).getTime();
+  function tick(){
+    let s = Math.max(0, Math.floor((end - Date.now())/1000));
+    if (s === 0) { document.getElementById('countdown').style.display = 'none'; return; }
+    document.getElementById('cd-d').textContent = Math.floor(s/86400);
+    document.getElementById('cd-h').textContent = String(Math.floor(s%86400/3600)).padStart(2,'0');
+    document.getElementById('cd-m').textContent = String(Math.floor(s%3600/60)).padStart(2,'0');
+  }
+  tick(); setInterval(tick, 30000);
+
+  // Course "Enquire" links preselect the form
+  document.querySelectorAll('[data-course]').forEach(a => a.addEventListener('click', () => {
+    document.getElementById('course-select').value = a.dataset.course;
+  }));
+
+  // Enquiry form → WhatsApp
+  document.getElementById('enquiry').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const msg = `Hello Speakeasy! I'd like to enquire.\nName: ${f.get('name')}\nPhone: ${f.get('phone')}\nEmail: ${f.get('email')||'-'}\nInterested in: ${f.get('course')}\nMessage: ${f.get('message')||'-'}`;
+    window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg), '_blank');
+  });
+
+  // Kana flashcards
+  const HIRA = {あ:'a',い:'i',う:'u',え:'e',お:'o',か:'ka',き:'ki',く:'ku',け:'ke',こ:'ko',さ:'sa',し:'shi',す:'su',せ:'se',そ:'so',た:'ta',ち:'chi',つ:'tsu',て:'te',と:'to',な:'na',に:'ni',ぬ:'nu',ね:'ne',の:'no',は:'ha',ひ:'hi',ふ:'fu',へ:'he',ほ:'ho',ま:'ma',み:'mi',む:'mu',め:'me',も:'mo',や:'ya',ゆ:'yu',よ:'yo',ら:'ra',り:'ri',る:'ru',れ:'re',ろ:'ro',わ:'wa',を:'wo',ん:'n'};
+  const KATA = {ア:'a',イ:'i',ウ:'u',エ:'e',オ:'o',カ:'ka',キ:'ki',ク:'ku',ケ:'ke',コ:'ko',サ:'sa',シ:'shi',ス:'su',セ:'se',ソ:'so',タ:'ta',チ:'chi',ツ:'tsu',テ:'te',ト:'to',ナ:'na',ニ:'ni',ヌ:'nu',ネ:'ne',ノ:'no',ハ:'ha',ヒ:'hi',フ:'fu',ヘ:'he',ホ:'ho',マ:'ma',ミ:'mi',ム:'mu',メ:'me',モ:'mo',ヤ:'ya',ユ:'yu',ヨ:'yo',ラ:'ra',リ:'ri',ル:'ru',レ:'re',ロ:'ro',ワ:'wa',ヲ:'wo',ン:'n'};
+  let set = HIRA, cur = 'あ';
+  const kc = document.getElementById('kchar'), ka = document.getElementById('kans');
+  function next(){ const k = Object.keys(set); let n; do { n = k[Math.floor(Math.random()*k.length)]; } while(n===cur); cur = n; kc.textContent = n; ka.textContent = ''; }
+  document.getElementById('knext').onclick = next;
+  document.getElementById('kshow').onclick = () => ka.textContent = set[cur];
+  document.querySelectorAll('.toggle button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('.toggle button').forEach(x => x.classList.remove('on'));
+    b.classList.add('on'); set = b.dataset.set === 'kata' ? KATA : HIRA; cur=''; next();
+  });
+
+  // Scroll reveal
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
